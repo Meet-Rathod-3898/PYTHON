@@ -1,0 +1,7 @@
+FRIENDS =["RAM","SHYAM","KISHAN","JAYDIP","VIREN",67.45,True,False]
+print(FRIENDS[2])
+
+FRIENDS[2] ="RAHUL"
+print(FRIENDS)
+FRIENDS.remove("JAYDIP")
+print(FRIENDS)
